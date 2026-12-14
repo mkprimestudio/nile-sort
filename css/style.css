@@ -114,3 +114,12 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .home-row { flex-wrap: wrap; justify-content: center; gap: 10px; }
 #btnLang { padding: 0 16px; min-width: 56px; justify-content: center; }
 html[dir="rtl"] .logo h1 { font-size: 44px; }
+
+/* --- Arabic line-height fixes (Cairo has taller glyph boxes) --- */
+.btn-play { height: auto; min-height: 82px; padding-top: 8px; padding-bottom: 10px; line-height: 1.15; }
+.btn-play.small { height: auto; min-height: 60px; padding-top: 6px; padding-bottom: 8px; }
+.bar { padding-bottom: 8px; }
+.bar-title { line-height: 1.3; }
+.bar-title small { line-height: 1.35; }
+.tool { height: auto; min-height: 68px; padding: 8px 0 10px; }
+.tools { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); }
