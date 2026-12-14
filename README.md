@@ -50,3 +50,9 @@ An Egyptian water-sort puzzle by **MK Prime Studio**: pour, match, and fill ever
 **Google Play:** web only for now.
 
 **License:** MIT, see [LICENSE](LICENSE).
+
+## Screenshots
+
+| الرئيسية | اللعب |
+| --- | --- |
+| <img src="screenshots/ar-home.png" width="230"> | <img src="screenshots/ar-game.png" width="230"> |
